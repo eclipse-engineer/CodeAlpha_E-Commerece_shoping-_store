@@ -19,7 +19,7 @@ A basic e-commerce website built for my CodeAlpha internship (Task: Simple E-com
 
 1. Clone the repository
    ```
-   git clone https://github.com/eclipse-engineer/codealpha-ecommerce-store.git
+   git clone https://github.com/eclipse-engineer/CodeAlpha-ecommerce-store.git
    cd codealpha-ecommerce-store
    ```
 2. Install packages
